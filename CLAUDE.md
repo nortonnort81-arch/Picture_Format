@@ -17,3 +17,7 @@ The five default labels: `needs-triage`, `needs-info`, `ready-for-agent`, `ready
 ### Domain docs
 
 Single-context: one `GLOSSARY.md` and `docs/adr/` at the repo root, created when first needed. See `docs/agents/domain.md`.
+
+### Research
+
+`docs/research/README.md` summarises cited research on the scan → OCR/layout → PDF/DOCX/Excel pipeline. Read it before `/grill-with-docs`, `/grilling` or any design discussion, and treat it as the reference for options and facts. Decisions go in ADRs, not there.
