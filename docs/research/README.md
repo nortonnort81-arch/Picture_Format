@@ -8,6 +8,11 @@ Researched 2027-01-01 from primary sources (official docs, repos, pricing pages)
 | [02-ocr-layout.md](02-ocr-layout.md) | OCR engines and which ones return layout |
 | [03-tables-excel.md](03-tables-excel.md) | Table recognition and writing .xlsx |
 | [04-pdf-docx-output.md](04-pdf-docx-output.md) | Building layout-faithful PDF and DOCX |
+| [05-web-app.md](05-web-app.md) | Web app first: browser capture, free "basic" processing path, export libs in browser/Node, Stripe trials |
+| [06-tesseract-vs-paddle.md](06-tesseract-vs-paddle.md) | Tesseract / Tesseract.js vs PaddleOCR (PP-OCRv6, PP-StructureV3, VL, PaddleOCR.js) for the free path: layout, benchmarks, photo robustness, cost per 1,000 pages, spike plan |
+| [07-capacitor.md](07-capacitor.md) | Capacitor for the v2 Android app: vs Cordova/React Native/TWA, GitHub Actions builds, Next.js static export, ML Kit scanner plugin, Play Billing |
+| [08-philippine-payments.md](08-philippine-payments.md) | Selling Premium in PHP: Stripe (not in PH), PayMongo / Xendit / Maya / Dragonpay / Paddle subscriptions, GCash limits, Google Play fees and PH payment methods, 12% VAT, shared entitlement model |
+| [09-privacy-azure.md](09-privacy-azure.md) | Privacy for the cloud path: Azure Document Intelligence 24h retention and Delete Analyze Result, Southeast Asia region, Philippine DPA (RA 10173) / IRR / NPC Circular 2022-04: consent, notice, processor contract, 72h breach notice, registration |
 
 ## Proposed pipeline
 
